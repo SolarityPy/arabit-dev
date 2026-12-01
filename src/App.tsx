@@ -24,8 +24,6 @@ function Home() {
                 <p>Co-founder and Executive Director of CyberAcad, a 501(c)(3) cybersecurity
                     education nonprofit. Co-founder and infrastructure lead for boroCTF.
                     3x CyberPatriot Platinum.</p>
-                <p>Strongest in Python. Learning C to go deep on reverse engineering and
-                    binary exploitation.</p>
             </div>
             <ul className="inline-links">
                 {contacts.map(c => <li key={c.name}><External href={c.link}>{c.name}</External></li>)}
