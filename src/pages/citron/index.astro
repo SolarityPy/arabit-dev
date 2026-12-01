@@ -1,0 +1,47 @@
+---
+import Layout from '../../layouts/Layout.astro'
+---
+
+<Layout title="Citron | Karl Arabit">
+    <article>
+        <h2>Citron</h2>
+        <p>
+            Citron is my personal chief of staff: a private app I built and run on my own home server.
+            It runs Claude Code sessions that build things for me, keeps track of my projects, and
+            reads my email so I only see what needs my attention.
+        </p>
+        <p>
+            It has one user, me. It isn't offered to anyone else, and there's nothing to sign up for.
+        </p>
+
+        <h3>What it does with Gmail</h3>
+        <ul>
+            <li>Reads new mail in my own Gmail accounts and writes a short summary of each email.</li>
+            <li>Sorts it into what needs me, what's worth knowing, and what can be ignored.</li>
+            <li>Saves reply drafts in Gmail after I approve the exact text. It can't send email: I send every draft myself.</li>
+        </ul>
+
+        <p><a href="/citron/privacy">Privacy policy</a></p>
+        <p>Questions: <a href="mailto:karl@cyberacad.org">karl@cyberacad.org</a></p>
+    </article>
+</Layout>
+
+<style>
+    article {
+        max-width: 42rem;
+        line-height: 1.6;
+        padding-bottom: 2rem;
+    }
+    h2 {
+        padding-top: 1rem;
+    }
+    h3 {
+        margin-top: 2rem;
+    }
+    a {
+        color: var(--accent);
+    }
+    a:hover {
+        color: var(--accent-hover);
+    }
+</style>

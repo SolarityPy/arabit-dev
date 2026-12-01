@@ -1,0 +1,78 @@
+---
+import Layout from '../../layouts/Layout.astro'
+---
+
+<Layout title="Citron privacy policy | Karl Arabit">
+    <article>
+        <h2>Citron privacy policy</h2>
+        <p><em>Effective December 1, 2026</em></p>
+
+        <p>
+            Citron is a personal app run by Karl Arabit on his own server. Its only user is Karl, and it
+            only connects to Google accounts that belong to him. This page explains what it does with
+            data from those accounts.
+        </p>
+
+        <h3>What Citron accesses</h3>
+        <p>When Karl connects a Google account, Citron asks Google for two permissions:</p>
+        <ul>
+            <li><strong>Read email</strong> (<code>gmail.readonly</code>): to read new messages and decide what needs Karl's attention.</li>
+            <li><strong>Manage drafts</strong> (<code>gmail.compose</code>): to save reply drafts that Karl has approved. Citron has no feature that sends email; Karl sends every draft himself from Gmail.</li>
+        </ul>
+
+        <h3>How the data is used</h3>
+        <ul>
+            <li>Email text is used only to write short summaries for Karl, sort mail by importance, and draft replies he asked for.</li>
+            <li>To write those summaries, email text is processed by Anthropic's Claude under Karl's own Claude account. See <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">Anthropic's privacy policy</a>.</li>
+            <li>Data is never sold, never used for advertising, and never shared with anyone else.</li>
+        </ul>
+
+        <h3>What is stored, and where</h3>
+        <ul>
+            <li>Citron runs on Karl's home server, on an encrypted disk, and is not reachable from the public internet.</li>
+            <li>It stores the summaries it writes, each email's sender address, subject and message IDs, and the drafts Karl approved. It does not keep copies of full email bodies.</li>
+            <li>Google sign-in tokens are kept in a separate credential store on that server that Citron's AI sessions can't read.</li>
+            <li>Every Gmail action Citron takes is written to an audit log.</li>
+        </ul>
+
+        <h3>Removing access and deleting data</h3>
+        <p>
+            Access can be removed at any time in Citron's settings, which also revokes the token with
+            Google, or from the Google Account under Security, Your connections to third-party apps and
+            services. Stored summaries are deleted from the server on request.
+        </p>
+
+        <h3>Google API Services User Data Policy</h3>
+        <p>
+            Citron's use and transfer of information received from Google APIs adheres to the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+            including the Limited Use requirements.
+        </p>
+
+        <h3>Contact</h3>
+        <p><a href="mailto:karl@cyberacad.org">karl@cyberacad.org</a></p>
+    </article>
+</Layout>
+
+<style>
+    article {
+        max-width: 42rem;
+        line-height: 1.6;
+        padding-bottom: 2rem;
+    }
+    h2 {
+        padding-top: 1rem;
+    }
+    h3 {
+        margin-top: 2rem;
+    }
+    a {
+        color: var(--accent);
+    }
+    a:hover {
+        color: var(--accent-hover);
+    }
+    code {
+        font-size: 0.9em;
+    }
+</style>
