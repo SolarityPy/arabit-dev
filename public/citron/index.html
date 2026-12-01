@@ -1,8 +1,14 @@
----
-import Layout from '../../layouts/Layout.astro'
----
-
-<Layout title="Citron | Karl Arabit">
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Citron | Karl Arabit</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/citron/citron.css" />
+</head>
+<body>
+<main>
     <article>
         <h2>Citron</h2>
         <p>
@@ -24,24 +30,7 @@ import Layout from '../../layouts/Layout.astro'
         <p><a href="/citron/privacy">Privacy policy</a></p>
         <p>Questions: <a href="mailto:karl@cyberacad.org">karl@cyberacad.org</a></p>
     </article>
-</Layout>
-
-<style>
-    article {
-        max-width: 42rem;
-        line-height: 1.6;
-        padding-bottom: 2rem;
-    }
-    h2 {
-        padding-top: 1rem;
-    }
-    h3 {
-        margin-top: 2rem;
-    }
-    a {
-        color: var(--accent);
-    }
-    a:hover {
-        color: var(--accent-hover);
-    }
-</style>
+    <p><a href="/">Back to home</a></p>
+</main>
+</body>
+</html>

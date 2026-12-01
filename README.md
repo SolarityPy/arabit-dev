@@ -1,5 +1,22 @@
-# My Personal Website
+# arabit.dev
 
-> "Kiting one byte at a time. Truth nuke. " - Alexander Kyle Eberhardt
+Karl Arabit's portfolio. React + TypeScript, built with Vite, served at https://arabit.dev from the `arabit-dev` Cloudflare Worker (static assets).
 
-Currently live on arabit.dev (hopefully)
+## Run locally
+
+```sh
+npm ci
+npm run dev       # dev server
+npm run build     # type-check and build to dist/
+npm run preview   # serve the built site
+```
+
+## Editing content
+
+Projects, experience, skills and contact links live in `src/data.ts`. Logos are local files in `src/assets/`.
+
+## Deploy
+
+Pushing to `master` triggers Cloudflare Workers Builds: `npm run build`, then `wrangler deploy` with `wrangler.jsonc`, which serves `dist/` as static assets on the `arabit-dev` Worker (route `arabit.dev/*`).
+
+`public/citron/` holds the Citron homepage and privacy policy (linked from its Google OAuth consent screen). Keep those URLs working.

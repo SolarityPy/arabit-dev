@@ -1,0 +1,15 @@
+/* Plain text pages for Citron (Google OAuth homepage and privacy policy), in the portfolio's palette. */
+:root {
+  color-scheme: dark;
+  font: 18px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #e4e4e9;
+  background: #0F0F0F;
+}
+@media (max-width: 1024px) { :root { font-size: 16px; } }
+body { margin: 0; }
+main { max-width: 42rem; margin: 0 auto; padding: 40px 24px 64px; }
+h2 { color: mediumpurple; font-size: 2.2rem; line-height: 1.15; margin: 0 0 1rem; }
+h3 { color: white; margin: 2rem 0 0.5rem; line-height: 1.2; }
+a { color: mediumpurple; }
+a:hover { color: white; }
+code { font-size: 0.9em; }
