@@ -13,7 +13,7 @@ npm run preview   # serve the built site
 
 ## Editing content
 
-Projects, experience, skills and contact links live in `src/data.ts`. Logos are local files in `src/assets/`.
+Projects, experience, skills and contact links live in `src/data.ts`. Tabs are linkable (`/#projects`, `/#experience`, ...).
 
 ## Deploy
 
