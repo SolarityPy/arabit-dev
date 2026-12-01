@@ -1,0 +1,13 @@
+// Cloudflare Workers Builds deploys this repo to the "arabit-dev" Worker on push to master.
+// The site is static: `npm run build` writes dist/, served as Worker static assets.
+{
+  "name": "arabit-dev",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // /citron/privacy serves citron/privacy/index.html
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "arabit.dev/*", "zone_name": "arabit.dev" }]
+}
